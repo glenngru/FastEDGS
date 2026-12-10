@@ -1,0 +1,9 @@
+[project]
+name = "fastedgs"
+version = "0.1.0"
+description = "Fast, 3DGS-free re-implementation of the EDGS Gaussian initialisation"
+requires-python = ">=3.9"
+dependencies = ["torch", "numpy", "scipy", "pillow"]
+
+[tool.setuptools]
+packages = ["fastedgs"]

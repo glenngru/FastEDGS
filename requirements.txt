@@ -1,0 +1,6 @@
+torch
+numpy
+scipy
+pillow
+# RoMa (add as submodule, see README): einops, torchvision, opencv-python, kornia, timm, loguru, tqdm, ...
+# optional: fused-local-corr (faster RoMa), plyfile + pytest (verification only)
