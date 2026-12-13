@@ -21,7 +21,7 @@ cd FastEDGS
 
 pip install -r requirements.txt -r submodules/RoMa/requirements.txt      # RoMa deps
 
-pip install .
+pip install . submodules/RoMa
 
 # Optional: faster RoMa CUDA correlation kernel (compiled against installed PyTorch)
 ./scripts/build_local_corr.sh
